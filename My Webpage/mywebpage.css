@@ -1,0 +1,132 @@
+*{
+    margin: 0;
+    background-color: antiquewhite;
+}
+
+
+.body{
+    color: rgb(15, 5, 5);
+    /* background-color: rgb(10, 85, 192); */
+    display:flex;
+    justify-content: space-between;
+    padding: 20px 10%;
+    align-items: center;
+    /* position:absolute */
+    /* z-index: 100; */
+    opacity:0px;
+    animation: slideTop 1s ease forwards;
+
+}
+.body1{
+    font-size: xx-large;
+    color: white;
+}
+.body2{
+    font-style: normal;
+    font-size: 30px;
+    
+}
+.body3{
+    padding:10px;
+    background-color: rgb(250, 246, 246);
+    border-radius: 10px;
+    border: 0cap;
+    color: rgb(100, 2, 2);
+    font-weight: bold;
+    /* position:relative; */
+    cursor:default;
+    opacity:0px;
+    animation: slideTop 1s ease forwards;
+    box-shadow: 0 0 5px chocolate;
+}
+.fit img{
+    display:flex;
+    justify-content: space-between;
+    background-color: antiquewhite;
+    border-radius: 15px;
+    border: none;
+}
+.gen{
+   align-items: center;
+   margin-left: 30px;
+   margin-top: 10px;
+   /* background-color: antiquewhite; */
+   /* border-radius: 5px; */
+}
+.ge img{
+    margin-top: 10px;
+    margin-right: 20px;
+    /* background-color: antiquewhite; */
+    /* border-radius: 5px; */
+}
+.tp{
+    /* margin-top: 8px; */
+    /* margin-left: 12px; */
+    /* border-radius: 10px; */
+    /* border: 10px; */
+    /* align-items:center ; */
+}
+.tp2{
+    margin-right: 60px;
+    margin-top: 20px;
+}
+.tp1{
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    border-radius: 15px;
+    background-color: brown;
+    font-size: 11px;
+    font-weight: bold;
+    border: 0px;
+}
+.tp3{
+    padding: 50px;
+    margin-left: 100px ;
+    border-radius: 10px;
+    border: none;
+    /* background-color: rgb(109, 105, 30); */
+}
+.pol{
+    text-align: center;
+    margin-top: 50px;
+    margin-left: 150px;
+    font-weight:bold;
+    font-size: 30px;
+    /* background-color: antiquewhite; */
+}
+.cop{
+    margin-top: 40px;
+    display: flex;
+    /* align-items: center; */
+    justify-content: space-around;
+    font-size: 23px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-spacing: 10px;
+    background-color: antiquewhite;
+}
+.c.op{
+    font-size: 20px;
+    /* word-spacing: 10px; */
+}
+.op{
+    text-align: center;
+}
+.op2 img{
+    border-radius: 25px;
+    border: none;
+}
+
+
+
+@keyframes fadeOut {
+    from { opacity: 1; visibility: visible;}
+    to { opacity: 0; visibility: hidden;}
+}
+
+.body{
+    animation: fadeOut linear both;
+    animation-timeline: scroll(root);
+    animation-range: 1px 70px;
+}
